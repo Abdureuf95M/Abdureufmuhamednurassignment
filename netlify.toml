@@ -1,0 +1,5 @@
+# The website lives in the "abdureufmuhamednurassignment" folder, so publish
+# that folder as the site root (otherwise there is no index.html at "/" and
+# Netlify shows "Page not found").
+[build]
+  publish = "abdureufmuhamednurassignment"
