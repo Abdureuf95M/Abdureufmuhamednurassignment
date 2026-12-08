@@ -1,0 +1,5 @@
+# The site files live in the "abdureufmuhamednurassignment" folder.
+# Publishing that folder serves index.html at the site root:
+# https://abdureufmuhamednurassignment.netlify.app/
+[build]
+  publish = "abdureufmuhamednurassignment"

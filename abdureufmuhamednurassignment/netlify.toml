@@ -1,4 +1,0 @@
-# Deploy this folder (abdureufmuhamednurassignment) as the Netlify site root.
-# index.html must remain in this directory.
-[build]
-  publish = "."
