@@ -1,0 +1,4 @@
+# Deploy the repository root as the Netlify site root.
+# index.html must remain in this directory.
+[build]
+  publish = "."
